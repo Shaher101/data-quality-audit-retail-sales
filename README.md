@@ -18,10 +18,10 @@ Data quality score improved from **10% to 80%** of records passing
 all 6 dimensions after remediation.
 
 ## Dashboard
-![Dashboard](Data Quality Project.png)
+![Dashboard](screenshots/05_dashboard.png)
 
 ## Before vs After
-![Verification](Data Quality Project.png)
+![Verification](screenshots/07_verification.png)
 
 ## Tools
 Microsoft Excel (formulas, conditional logic, charts)
