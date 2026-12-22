@@ -65,9 +65,3 @@ This is a small-scale practical project using a 10-record sample dataset. It foc
 ## Author
 
 Shaher Hashem
-
-
-## Dashboard
-![Dashboard](screenshots/05_dashboard.png)
-## Before vs After
-![Verification](screenshots/07_verification.png)
